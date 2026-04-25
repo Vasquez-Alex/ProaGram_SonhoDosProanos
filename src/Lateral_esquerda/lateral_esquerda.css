@@ -1,0 +1,115 @@
+
+.LateralEsquerda {
+    width: 35vh;
+    border-right: 3px solid hsl(0, 0%, 50%);
+}
+
+.LateralEsquerda li {
+    list-style: none;
+    margin: 3vh 4vw;
+}
+
+.LateralEsquerda li .menu {
+    font-weight: bold;
+}
+
+.topo_logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap : 10px;
+    margin-top: 2vh;
+}
+
+
+/* Baixando no fonts a fonte do insta e usando ele com keys*/
+@font-face {
+    font-family: 'InstagramSans';
+    src: url('../assets/font/InstagramSans-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* usando  variavel da logo do insta */
+.topo_logo span {
+    font-family: 'InstagramSans', sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.topo_logo img {
+    width: 30px;
+    height: 30px;
+}
+
+li {
+    list-style: none;
+    margin: 3vh 4vw;
+    display: flex;
+    align-items: center; 
+    gap: 15px; 
+}
+
+ul li span {
+    font-family: 'InstagramSans', sans-serif;   
+    font-size: 18px;
+    font-weight: 500;
+}
+
+ul li svg path{
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.botao-item {
+    display: flex;
+    align-items: center; 
+    gap: 15px;            
+    width: 100%;  
+    padding: 12px 10px;
+    margin: 5px 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px; 
+    font-family: 'InstagramSans', sans-serif;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+.botao-item:hover {
+    background-color: #f2f2f2;
+}
+
+.header_baixo {
+    display: flex;
+    justify-content: center;
+    margin-top: 40vh;
+}
+.header_baixo button {
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+    padding: 10px 20px;
+    background-color: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'InstagramSans', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.header_baixo .botao-item span {
+    font-family: 'InstagramSans', sans-serif;
+    font-size: 16px;
+    font-size: larger;
+} 
+
+
+.menu {
+    font-weight: 500;
+    color: #000;
+}

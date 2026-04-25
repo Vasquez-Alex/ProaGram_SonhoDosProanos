@@ -1,0 +1,186 @@
+.Principal {
+  background-color: hsl(0,0%, 90%);
+  padding-left: 5vh;
+  padding-right: 5vh;
+}
+
+
+/* Aqui sera a parte do post */
+.Post {
+  background-color: hsl(0, 0%, 100%);
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.Post_header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  padding-top: 2vh;
+  margin-left: 3vw;
+}
+
+.Post_header span {
+  font-weight: normal;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.Post .Post_header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.Post .Post_body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  padding-left: 6vw;
+  padding-right: 6vw;
+}
+
+.Post .Post_body img {
+  width: 89%;
+  display: block;
+  align-items: center;
+  border-radius: 10px;
+  max-height: 80vh;
+  max-width: 40vw;
+}
+
+.Post_footer {
+  height: 100%;
+  margin-left: 3vw;
+  max-width: 30vw;
+  display: flex;
+  padding: 10px;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.Post_footer button {
+    display: flex;
+    align-items: center; 
+    gap: 5px;            
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* Nao conhecia essa tecnica*/
+.Post .Post_Texto{
+  white-space: pre-wrap;
+  padding-right: 5%;
+  margin-left: 3vw;
+  margin-bottom: 10px;
+  padding-bottom: 2vh;
+  font-size: 16px;
+}
+
+.Post_Valor_Icons {
+  font-size: 25px;
+  margin-left: 5px;
+  font-weight: bold;
+  color: black;
+}
+
+
+
+/* story */
+.Linha_Storys {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.Story_content {
+  flex: 0 0 200px;
+  margin-bottom: 5px;
+  align-items: center;
+  margin: 10px;
+  justify-content: center;
+  max-width: 6vw;
+  border: none;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.Story_content .Viu_Story {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  border: 3px solid transparent;
+
+}
+
+.Story_content:hover {
+  background-color: transparent;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.Story_content img {
+  width: 6vw;
+  height: 14vh;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+}
+
+
+
+.Story_content span {
+  display: column;
+  text-align: center;
+  margin-top: 5px;
+  font: bold 14px Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+
+
+/* Bora ver os videos dos Storys */
+
+.Tocando_Story {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.FullScreen_Video {
+  height: 90vh;
+  aspect-ratio: 9/16; /* este aqui vou manipular melhor quando deixar responsivo*/
+  max-width: 400px;
+  width: 90%;
+  border-radius: 10px;
+  outline: none;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.Tocando_Story button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: white;
+  font-size: 50px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
